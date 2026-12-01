@@ -5,6 +5,10 @@
   "maintainers": ["erviker"],
   "versions": [
     {
+      "version": "1.0.1",
+      "sha256": "cccc286b4ae95767821ca168ba16e58572379a94c33366933eeb9ab947a24e91"
+    },
+    {
       "version": "1.0.0",
       "sha256": "6af5d2fce89a5e56187ec6beeb26e5d5d8191568226ae9bb27f5f1365d94d90c"
     }
